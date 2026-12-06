@@ -32,6 +32,21 @@ Every project starts with a business question and ends with an answer and a reco
 
 <table>
 <tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/loan-default-ai-sql-audit"><img src="assets/credit-risk-lab.png" alt="Credit Risk Lab preview showing next-month default rates and AI SQL audit scores"/></a></td>
+<td valign="top">
+
+### 💳 [Credit Risk Lab](https://github.com/akanksha-ghadage/AI-projects/tree/main/loan-default-ai-sql-audit)
+**Question.** Which repayment patterns preceded default, and could AI answer credit-risk questions correctly in SQL?
+
+**Answer.** On 30,000 Taiwanese credit-card accounts, next-month default was **60.0%** with three or more delayed months and **11.7%** with none. One model scored **8/30** with raw tables and **20/30** with documented dbt views.
+
+`DuckDB` `dbt` `Python` `Streamlit`
+
+**[▶ Live app](https://credit-risk-lab-akanksha.streamlit.app/)** · [Decision memo](https://github.com/akanksha-ghadage/AI-projects/blob/main/loan-default-ai-sql-audit/reports/decision_memo.pdf) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/loan-default-ai-sql-audit)
+
+</td>
+</tr>
+<tr>
 <td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/mandi-price-tracker"><img src="assets/mandi.png" alt="Mandi Price Tracker app"/></a></td>
 <td valign="top">
 
