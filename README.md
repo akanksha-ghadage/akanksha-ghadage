@@ -1,16 +1,128 @@
-# Akanksha Ghadage
+<div align="center">
 
-MCA student in Pune, graduating in 2027. I use SQL, Python, Excel, and Power BI to validate data and turn findings into practical recommendations. I’m looking for data analytics and business intelligence internships in Pune.
+<img src="banner.png" alt="Akanksha Ghadage, Data Analyst" width="100%"/>
 
-[LinkedIn](https://www.linkedin.com/in/akanksha-ghadage-/)
+### Hi, I'm Akanksha 👋
 
-## Selected analytics projects
+**MCA student in Pune (graduating 2027) looking for a Data Analyst / Business Intelligence internship.**<br/>
+I clean and check data before I trust it, find the one number that matters, and turn it into a clear recommendation.
 
-### [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation)
-Audited 541,909 invoice lines and reconciled £9.77 million in net sales. Excel and SQLite matched to the penny in all 13 months. Used Power Query and XLOOKUP to prepare and check the data, then flagged a £3,315 credit for review.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
+![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
+![Status](https://img.shields.io/badge/Open_to-Internships-2EA44F?style=for-the-badge)
 
-### [Bank Campaign Conversion Analysis](https://github.com/akanksha-ghadage/bank-campaign-conversion)
-Validated 45,211 campaign records and reconciled 5,289 subscriptions. Used Python, SQLite, and Power BI to identify high-effort segments and propose a randomized test of stopping follow-up after five attempts.
+</div>
 
-### [Uber Pickup Delay and Hotspot Analysis](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations)
-Analyzed 15.36 million NYC Uber trips with DuckDB, Pandas, and Power BI. At JFK on weekdays from 9 to 10 p.m., 37.32% of valid pickups waited over 10 minutes, compared with 8.34% in other Queens zones during the same hour.
+---
+
+## 🧰 Tools I use
+
+| Area | Tools |
+|---|---|
+| **Query and analyse** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFC107?style=flat-square&logo=duckdb&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **Report and visualise** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel_·_Power_Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
+| **Statistics** | ![A/B testing](https://img.shields.io/badge/A%2FB_testing-6E40C9?style=flat-square) ![Hypothesis tests](https://img.shields.io/badge/Hypothesis_tests_·_CIs-6E40C9?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) |
+| **Data pipelines** | ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+---
+
+## 📊 Projects
+
+Every project starts with a business question and ends with an answer and a recommendation. Click a title to see the code, the dashboard and a one-page summary.
+
+<table>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/mandi-price-tracker"><img src="assets/mandi.png" alt="Mandi Price Tracker app"/></a></td>
+<td valign="top">
+
+### 🌾 [Mandi Price Tracker](https://github.com/akanksha-ghadage/mandi-price-tracker)
+**Question:** Which mandi is paying the most for my crop today, and has the price suddenly jumped or crashed?
+
+**What I built:** A daily pipeline on government data (data.gov.in, about 16,000 prices a day across India). It cleans and models the data with dbt, runs data-quality tests, shows the best-paying mandis in a public app and sends Telegram alerts when a price moves 25% from its normal level. Along the way it found and removed 827 duplicate rows in a single day's government feed.
+
+`Python` `SQL` `dbt` `DuckDB` `Streamlit` `GitHub Actions`
+
+**[▶ Live app](https://mandi-price-tracker-akanksha-ghadage.streamlit.app/)** · [Code](https://github.com/akanksha-ghadage/mandi-price-tracker)
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/bank-campaign-conversion"><img src="assets/bank.png" alt="Conversion by number of contacts chart"/></a></td>
+<td valign="top">
+
+### 🏦 [Bank Campaign Conversion](https://github.com/akanksha-ghadage/bank-campaign-conversion)
+**Question:** Where should a bank spend its limited calling time?
+
+**Answer:** Conversion falls from **14.6%** after one call to **5.8%** after six or more. One segment used **23,268 calls for just 150 sign-ups**. I recommended a randomised test of stopping after five attempts.
+
+`Python` `SQL` `Power BI` `45,211 records`
+
+[Decision memo (PDF)](https://github.com/akanksha-ghadage/bank-campaign-conversion/blob/main/campaign_recommendation.pdf) · [Code](https://github.com/akanksha-ghadage/bank-campaign-conversion)
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/online-retail-sales-reconciliation"><img src="assets/retail.png" alt="Excel reconciliation dashboard"/></a></td>
+<td valign="top">
+
+### 🧾 [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation)
+**Question:** What are the real net sales once returns and credits are taken out, and does every number tie back to source?
+
+**Answer:** **£9.77M** net sales from 541,909 invoice lines. Excel and SQL match **to the penny in all 13 months**. I flagged a £3,315 credit booked to the wrong product for finance to review.
+
+`Excel` `Power Query` `XLOOKUP` `SQL`
+
+[Excel dashboard](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation/raw/main/excel/Retail_Sales_Reconciliation.xlsx) · [Finance handoff](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation/blob/main/reports/finance_handoff.md) · [Code](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation)
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats"><img src="assets/abtest.png" alt="A/B test effect by player group"/></a></td>
+<td valign="top">
+
+### 🧪 [A/B Test Case Study + Sample-Size Calculator](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats)
+**Question:** Should a mobile game move its first gate from level 30 to level 40?
+
+**Answer:** No. 7-day retention dropped **0.82 pp** (p = 0.002). I also found the test's 50/50 split was broken, traced it to players who quit early, and corrected the estimate. Built a free calculator so anyone can plan a test.
+
+`Python` `pandas` `SciPy` `statsmodels` `Streamlit` `90,189 players`
+
+**[▶ Live calculator](https://ab-test-sample-size-calculator.streamlit.app/)** · [Decision memo](https://github.com/akanksha-ghadage/AI-projects/blob/main/ab-test-cookie-cats/reports/02_decision_memo.md) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats)
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations"><img src="assets/uber.png" alt="JFK pickup delay heatmap"/></a></td>
+<td valign="top">
+
+### 🚕 [Uber Pickup Delay Hotspots](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations)
+**Question:** Where and when do riders wait too long, often enough to fix?
+
+**Answer:** JFK Airport on weekday nights (9 to 10 p.m.): **37.3%** of pickups waited over 10 minutes, against **8.3%** elsewhere in Queens. It ranked first of 149 recurring hotspots, every week of the month.
+
+`SQL` `DuckDB` `pandas` `Power BI` `15.36M trips`
+
+[One-page recommendation (PDF)](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations/blob/main/docs/operations_recommendation.pdf) · [Code](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations)
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✅ How I work
+
+- **Check before I conclude.** Row counts, duplicates and totals are reconciled before any chart is made, and I write down what I excluded and why.
+- **Lead with the answer.** Each project has a one-page memo: the question, the number, and what I would do next.
+- **Make it reproducible.** SQL, Python and tests are in the repo, so anyone can rerun the analysis and get the same result.
+
+📚 Python practice notebooks from my coursework: [python_assignments](https://github.com/akanksha-ghadage/python_assignments)
+
+---
+
+<div align="center">
+
+**Hiring for a data or BI internship? I'd love to talk.**<br/>
+[Connect with me on LinkedIn](https://www.linkedin.com/in/akanksha-ghadage-/)
+
+</div>
