@@ -19,10 +19,11 @@ I clean and check data before I trust it, find the one number that matters, and 
 
 | Area | Tools |
 |---|---|
-| **Query and analyse** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFC107?style=flat-square&logo=duckdb&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **Query and analyse** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFC107?style=flat-square&logo=duckdb&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat-square&logo=delta&logoColor=white) |
 | **Report and visualise** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel_·_Power_Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
 | **Statistics** | ![A/B testing](https://img.shields.io/badge/A%2FB_testing-6E40C9?style=flat-square) ![Hypothesis tests](https://img.shields.io/badge/Hypothesis_tests_·_CIs-6E40C9?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) |
 | **Data pipelines** | ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **AI, checked** | ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Text-to-SQL](https://img.shields.io/badge/Text--to--SQL_·_accuracy_tests-6E40C9?style=flat-square) ![RAG](https://img.shields.io/badge/RAG_with_citations-6E40C9?style=flat-square) |
 
 ---
 
@@ -31,6 +32,23 @@ I clean and check data before I trust it, find the one number that matters, and 
 Every project starts with a business question and ends with an answer and a recommendation. Click a title to see the code, the dashboard and a one-page summary.
 
 <table>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india"><img src="assets/credit-pulse.png" alt="Credit Pulse India app showing bank credit of Rs 231.8 lakh crore, up 19.5% year on year"/></a></td>
+<td valign="top">
+
+### 🏛️ [Credit Pulse India](https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india)
+**Question.** Where is Indian bank credit growing, how have bad loans moved, and can an AI analyst answer questions about it without making things up?
+
+**Answer.** Bank credit grew **19.5%** in the year to October 2026 (11.3% a year earlier), led by NBFC lending (**+33%**) and gold loans (**+73%**). Farm loans have the highest bad-loan ratio at **5.1%**. The AI analyst writes SQL you can check and scored **30/30** on a known-answer test after a prompt fix.
+
+**Also.** A PySpark + Delta lakehouse (bronze, silver, gold) tested against the main build, a Power BI model with 19 DAX measures, a daily rupee anomaly alert and a weekly AI brief where code drops any sentence with an unchecked number.
+
+`SQL` `Python` `PySpark` `Delta Lake` `Power BI (DAX)` `DuckDB` `Gemini` `GitHub Actions` `RBI data`
+
+**[▶ Live app](https://credit-pulse-india.streamlit.app/)** · [Decision memo](https://github.com/akanksha-ghadage/AI-projects/blob/main/credit-pulse-india/docs/memo.md) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india)
+
+</td>
+</tr>
 <tr>
 <td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/loan-default-ai-sql-audit"><img src="assets/credit-risk-lab.png" alt="Credit Risk Lab preview showing next-month default rates and AI SQL audit scores"/></a></td>
 <td valign="top">
