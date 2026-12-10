@@ -4,8 +4,8 @@
 
 ### Hi, I'm Akanksha 👋
 
-**MCA student in Pune (graduating 2027) looking for a Data Analyst / Business Intelligence internship.**<br/>
-I clean and check data before I trust it, find the one number that matters, and turn it into a clear recommendation.
+**MCA student in Pune (expected June 2027) seeking a Data Analyst or Business Intelligence internship.**<br/>
+I use SQL, Python, Power BI and Excel to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes seven projects and four live Streamlit apps, with a focus on banking, credit risk and product analytics.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
@@ -31,7 +31,7 @@ I clean and check data before I trust it, find the one number that matters, and 
 
 ## 📊 Projects
 
-Every project starts with a business question and ends with an answer and a recommendation. Click a title to see the code, the dashboard and a one-page summary.
+Explore the source code, live apps and decision memos below.
 
 <table>
 <tr>
@@ -41,7 +41,7 @@ Every project starts with a business question and ends with an answer and a reco
 ### 🏛️ [Credit Pulse India](https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india)
 **Question.** Where is Indian bank credit growing, how have bad loans moved, and can an AI analyst answer questions about it without making things up?
 
-**Answer.** Bank credit grew **19.5%** in the year to October 2026 (11.3% a year earlier), led by NBFC lending (**+33%**) and gold loans (**+73%**). Farm loans have the highest bad-loan ratio at **5.1%**. The AI analyst writes SQL you can check and scored **30/30** on a known-answer test after a prompt fix.
+**Answer.** Bank credit grew **19.5%** in the year to October 2026 (11.3% a year earlier), led by NBFC lending (**+33%**) and gold loans (**+73%**). Farm loans have the highest bad-loan ratio at **5.1%**. Requiring valid sector codes improved Gemini’s read-only SQL from **28/30 to 30/30** on the same known-answer test set.
 
 **Also.** A PySpark + Delta lakehouse (bronze, silver, gold) tested against the main build, a Power BI model with 19 DAX measures, a daily rupee anomaly alert and a weekly AI brief where code drops any sentence with an unchecked number.
 
@@ -73,7 +73,7 @@ Every project starts with a business question and ends with an answer and a reco
 ### 🌾 [Mandi Price Tracker](https://github.com/akanksha-ghadage/mandi-price-tracker)
 **Question:** Which mandi is paying the most for my crop today, and has the price suddenly jumped or crashed?
 
-**What I built:** A daily pipeline on government data (data.gov.in, about 16,000 prices a day across India). It cleans and models the data with dbt, runs data-quality tests, shows the best-paying mandis in a public app and sends Telegram alerts when a price moves 25% from its normal level. Along the way it found and removed 827 duplicate rows in a single day's government feed.
+**What I built:** A daily pipeline that loads about **16,000–17,000** Agmarknet price reports into MotherDuck, tests and models the data with dbt, and shows the best-paying mandis in Streamlit. A Mac in India runs ingestion and Telegram alerts. GitHub Actions runs tests and checks freshness. The pipeline removed **827 duplicate rows** from one daily feed.
 
 `Python` `SQL` `dbt` `DuckDB` `Streamlit` `GitHub Actions`
 
@@ -103,7 +103,7 @@ Every project starts with a business question and ends with an answer and a reco
 ### 🧾 [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation)
 **Question:** What are the real net sales once returns and credits are taken out, and does every number tie back to source?
 
-**Answer:** **£9.77M** net sales from 541,909 invoice lines. Excel and SQL match **to the penny in all 13 months**. I flagged a £3,315 credit booked to the wrong product for finance to review.
+**Answer:** **£9.77M** net sales from 541,909 invoice lines. Excel and SQL match **to the penny in all 13 months**. I traced a **£3,315 credit** to a possible stock-code error and documented the evidence in a finance handoff memo.
 
 `Excel` `Power Query` `XLOOKUP` `SQL`
 
@@ -118,7 +118,7 @@ Every project starts with a business question and ends with an answer and a reco
 ### 🧪 [A/B Test Case Study + Sample-Size Calculator](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats)
 **Question:** Should a mobile game move its first gate from level 30 to level 40?
 
-**Answer:** No. 7-day retention dropped **0.82 pp** (p = 0.002). I also found the test's 50/50 split was broken, traced it to players who quit early, and corrected the estimate. Built a free calculator so anyone can plan a test.
+**Answer:** I recommended keeping the gate at level 30. Observed 7-day retention was **0.82 percentage points lower** in the test group (p = 0.002). A sample ratio mismatch was concentrated among players who completed fewer than 30 rounds. Using 30 rounds as a proxy for exposure, the estimated difference was **−0.87 percentage points** (p = 0.11). I built a calculator for sample size and minimum detectable effect.
 
 `Python` `pandas` `SciPy` `statsmodels` `Streamlit` `90,189 players`
 
@@ -133,7 +133,7 @@ Every project starts with a business question and ends with an answer and a reco
 ### 🚕 [Uber Pickup Delay Hotspots](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations)
 **Question:** Where and when do riders wait too long, often enough to fix?
 
-**Answer:** JFK Airport on weekday nights (9 to 10 p.m.): **37.3%** of pickups waited over 10 minutes, against **8.3%** elsewhere in Queens. It ranked first of 149 recurring hotspots, every week of the month.
+**Answer:** JFK Airport on weekday nights (9 to 10 p.m.): **37.3%** of pickups waited over 10 minutes, against **8.3%** elsewhere in Queens. It ranked first of 149 recurring hotspots across five comparable weeks.
 
 `SQL` `DuckDB` `pandas` `Power BI` `15.36M trips`
 
@@ -145,10 +145,16 @@ Every project starts with a business question and ends with an answer and a reco
 
 ---
 
+## Credentials and research
+
+- **IBM Data Analyst Professional Certificate**, July 2025.
+- **HackerRank SQL**, [Advanced](https://www.hackerrank.com/certificates/0e593091a64c), [Intermediate](https://www.hackerrank.com/certificates/738355e46981) and [Basic](https://www.hackerrank.com/certificates/87b20c7864c4), December 2026.
+- Co-author of [AI-Powered Mock Test System for Government Exam Preparation](https://www.ijsrd.com/articles/IJSRDV14I80071.pdf), IJSRD, November 2026.
+
 ## ✅ How I work
 
 - **Check before I conclude.** Row counts, duplicates and totals are reconciled before any chart is made, and I write down what I excluded and why.
-- **Lead with the answer.** Each project has a one-page memo: the question, the number, and what I would do next.
+- **Lead with the answer.** My decision memos explain the question, the result and what I would do next.
 - **Make it reproducible.** SQL, Python and tests are in the repo, so anyone can rerun the analysis and get the same result.
 
 📚 Python practice notebooks from my coursework: [python_assignments](https://github.com/akanksha-ghadage/python_assignments)
