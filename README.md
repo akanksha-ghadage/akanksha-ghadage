@@ -4,12 +4,12 @@
 
 ### Hi, I'm Akanksha 👋
 
-**MCA student in Pune (expected June 2027) seeking a Data Analyst or Business Intelligence internship.**<br/>
+**MCA student in Pune (expected June 2027) seeking Data Analyst or Business Intelligence internships and entry-level roles.**<br/>
 I use SQL, Python, Power BI and Excel to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes seven projects and four live Streamlit apps, with a focus on banking, credit risk and product analytics.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
-![Status](https://img.shields.io/badge/Open_to-Internships-2EA44F?style=for-the-badge)
+![Status](https://img.shields.io/badge/Open_to-Internships_and_entry--level_roles-2EA44F?style=for-the-badge)
 
 [![HackerRank SQL (Advanced) certified](https://img.shields.io/badge/HackerRank-SQL_(Advanced)_certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/0e593091a64c)
 
