@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Akanksha Ghadage, Data Analyst" width="100%"/>
+<img src="banner.png" alt="I check the numbers before I chart them. SQL, Python, Power BI, Excel, dbt, AI and RAG" width="100%"/>
 
 ### Hi, I'm Akanksha 👋
 
