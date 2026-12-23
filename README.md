@@ -145,9 +145,16 @@ Explore the source code, live apps and decision memos below.
 
 ---
 
+## Virtual internships
+
+- **Google AI-ML Virtual Intern** (in progress), EduSkills Foundation with Google for Developers, December 2026 to present.
+- **AI in Process Intelligence Intern**, EduSkills Foundation with Celonis, October to December 2026. [Verify](https://erpapi.eduskillsfoundation.org/internship-evaluation/verify/1275689/1606273)
+- **Business Analyst Intern**, EduSkills Foundation with Celonis, June to August 2026. [Verify](https://certificate.eduskillsfoundation.org/verify/43ce9f8662f00ee93736/43ce9f8662f00ee93736)
+
 ## Credentials and research
 
-- **IBM Data Analyst Professional Certificate**, July 2025.
+- **IBM Data Analyst Professional Certificate**, July 2025. [Certificate](https://coursera.org/verify/professional-cert/1KBFV6NOH2GC)
+- **Celonis badges**: [Process Intelligence Rising Star, Business](https://www.credly.com/badges/e990554d-9ea7-485e-92c3-ec1c461edcd8/public_url), [Write PQL Queries](https://www.credly.com/badges/41e7032a-f5bf-4bd1-b44a-759d2dd353a2/public_url), [Get Data into Celonis](https://www.credly.com/badges/73ba3b34-2553-46e0-b81d-26ded6959dc2/public_url), [Deliver Business Value with Celonis](https://www.credly.com/badges/9274043e-7500-4a98-9f83-3a1a48292084/public_url) and [Celonis Foundations](https://www.credly.com/badges/7eccec04-94d7-4553-b995-f19404234f4f/public_url), July to November 2026.
 - **The Complete dbt Bootcamp: Zero to Hero + Certification Prep**, Udemy, December 2026. [Certificate](https://ude.my/UC-20832c76-5416-4564-95ae-b6fdae354581)
 - **HackerRank SQL**, [Advanced](https://www.hackerrank.com/certificates/0e593091a64c), [Intermediate](https://www.hackerrank.com/certificates/738355e46981) and [Basic](https://www.hackerrank.com/certificates/87b20c7864c4), December 2026.
 - Co-author of [AI-Powered Mock Test System for Government Exam Preparation](https://www.ijsrd.com/articles/IJSRDV14I80071.pdf), IJSRD, November 2026.
@@ -164,7 +171,7 @@ Explore the source code, live apps and decision memos below.
 
 <div align="center">
 
-**Hiring for a data or BI internship? I'd love to talk.**<br/>
+**Hiring for a data or BI internship or entry-level role? I'd love to talk.**<br/>
 [Connect with me on LinkedIn](https://www.linkedin.com/in/akanksha-ghadage-/)
 
 </div>
