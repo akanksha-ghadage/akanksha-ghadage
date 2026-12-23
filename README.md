@@ -148,6 +148,7 @@ Explore the source code, live apps and decision memos below.
 ## Credentials and research
 
 - **IBM Data Analyst Professional Certificate**, July 2025.
+- **The Complete dbt Bootcamp: Zero to Hero + Certification Prep**, Udemy, December 2026. [Certificate](https://ude.my/UC-20832c76-5416-4564-95ae-b6fdae354581)
 - **HackerRank SQL**, [Advanced](https://www.hackerrank.com/certificates/0e593091a64c), [Intermediate](https://www.hackerrank.com/certificates/738355e46981) and [Basic](https://www.hackerrank.com/certificates/87b20c7864c4), December 2026.
 - Co-author of [AI-Powered Mock Test System for Government Exam Preparation](https://www.ijsrd.com/articles/IJSRDV14I80071.pdf), IJSRD, November 2026.
 
