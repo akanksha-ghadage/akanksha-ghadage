@@ -5,7 +5,7 @@
 ### Hi, I'm Akanksha 👋
 
 **MCA student in Pune (expected June 2027) seeking Data Analyst, Business Analyst or Risk Analyst internships and entry-level roles. Can start immediately, remote or anywhere in India.**<br/>
-I use SQL, Python, Power BI, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes nine projects and five live Streamlit apps, with a focus on banking, credit risk, product and operations analytics.
+I use SQL, Python, Power BI, Tableau, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes nine projects and five live Streamlit apps, with a focus on banking, credit risk, product and operations analytics.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
@@ -21,8 +21,8 @@ I use SQL, Python, Power BI, Excel and dbt to reconcile data, test assumptions a
 
 | Area | Tools |
 |---|---|
-| **Query and analyse** | [![SQL](https://img.shields.io/badge/SQL-HackerRank_certified-336791?style=flat-square&logo=postgresql&logoColor=white)](https://www.hackerrank.com/certificates/0e593091a64c) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFC107?style=flat-square&logo=duckdb&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat-square&logo=delta&logoColor=white) |
-| **Report and visualise** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel_·_Power_Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
+| **Query and analyse** | [![SQL](https://img.shields.io/badge/SQL-HackerRank_certified-336791?style=flat-square&logo=postgresql&logoColor=white)](https://www.hackerrank.com/certificates/0e593091a64c) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFC107?style=flat-square&logo=duckdb&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat-square&logo=delta&logoColor=white) |
+| **Report and visualise** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![Excel](https://img.shields.io/badge/Excel_·_Power_Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
 | **Statistics** | ![A/B testing](https://img.shields.io/badge/A%2FB_testing-6E40C9?style=flat-square) ![Hypothesis tests](https://img.shields.io/badge/Hypothesis_tests_·_CIs-6E40C9?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) |
 | **Data pipelines** | ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | **AI, checked** | ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Text-to-SQL](https://img.shields.io/badge/Text--to--SQL_·_accuracy_tests-6E40C9?style=flat-square) ![RAG](https://img.shields.io/badge/RAG_with_citations-6E40C9?style=flat-square) |
@@ -31,21 +31,28 @@ I use SQL, Python, Power BI, Excel and dbt to reconcile data, test assumptions a
 
 ## 📊 Projects
 
-Explore the source code, live apps and decision memos below.
-
 <table>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/grocery-customer-campaigns"><img src="assets/grocery.png" alt="Grocery app home page showing 503 slipping households, 22% of households and $164,120 of spend lost"/></a></td>
+<td valign="top">
+
+### 🛒 [Grocery Customers and Campaigns](https://github.com/akanksha-ghadage/grocery-customer-campaigns)
+**503 of 2,280** households cut their spending by more than half. Contacting the first 100 would cover **55%** of the spending lost. Past coupon campaigns couldn't be shown to raise sales, so I recommended a random holdout test. My AI analyst went from **24/40** to **39/40** after a fix.
+
+`PostgreSQL` `dbt` `Python` `Tableau` `Power BI` `Excel` `RAG`
+
+**[▶ Live app](https://grocery-customer-campaigns.streamlit.app/)** · [Recommendation](https://github.com/akanksha-ghadage/grocery-customer-campaigns/blob/main/reports/recommendation.md) · [Code](https://github.com/akanksha-ghadage/grocery-customer-campaigns)
+
+</td>
+</tr>
 <tr>
 <td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india"><img src="assets/credit-pulse.png" alt="Credit Pulse India app showing bank credit of Rs 231.8 lakh crore, up 19.5% year on year"/></a></td>
 <td valign="top">
 
 ### 🏛️ [Credit Pulse India](https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india)
-**Question.** Where is Indian bank credit growing, how have bad loans moved, and can an AI analyst answer questions about it without making things up?
+Indian bank credit grew **19.5%** in the year to October 2026, and gold loans grew **73%**. Built on RBI data, with an AI analyst whose SQL you can check. It went from **28/30** to **30/30** on the same test questions after I fixed its instructions.
 
-**Answer.** Bank credit grew **19.5%** in the year to October 2026 (11.3% a year earlier), led by NBFC lending (**+33%**) and gold loans (**+73%**). Farm loans have the highest bad-loan ratio at **5.1%**. Requiring valid sector codes improved Gemini’s read-only SQL from **28/30 to 30/30** on the same known-answer test set.
-
-**Also.** A PySpark + Delta lakehouse (bronze, silver, gold) tested against the main build, a Power BI model with 19 DAX measures, a daily rupee anomaly alert and a weekly AI brief where code drops any sentence with an unchecked number.
-
-`SQL` `Python` `PySpark` `Delta Lake` `Power BI (DAX)` `DuckDB` `Gemini` `GitHub Actions` `RBI data`
+`SQL` `Python` `DuckDB` `PySpark` `Power BI (DAX)` `Gemini`
 
 **[▶ Live app](https://credit-pulse-india.streamlit.app/)** · [Decision memo](https://github.com/akanksha-ghadage/AI-projects/blob/main/credit-pulse-india/docs/memo.md) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/credit-pulse-india)
 
@@ -56,47 +63,11 @@ Explore the source code, live apps and decision memos below.
 <td valign="top">
 
 ### 💳 [Credit Risk Lab](https://github.com/akanksha-ghadage/AI-projects/tree/main/loan-default-ai-sql-audit)
-**Question.** Which repayment patterns preceded default, and could AI answer credit-risk questions correctly in SQL?
+Across 30,000 Taiwanese credit-card accounts, **60.0%** of customers with three or more late months defaulted, against **11.7%** of those never late. AI-written SQL got **8/30** answers right on raw tables and **20/30** with documented dbt views.
 
-**Answer.** On 30,000 Taiwanese credit-card accounts, next-month default was **60.0%** with three or more delayed months and **11.7%** with none. One model scored **8/30** with raw tables and **20/30** with documented dbt views.
-
-`DuckDB` `dbt` `Python` `Streamlit`
+`SQL` `dbt` `DuckDB` `Python` `Streamlit`
 
 **[▶ Live app](https://credit-risk-lab-akanksha.streamlit.app/)** · [Decision memo](https://github.com/akanksha-ghadage/AI-projects/blob/main/loan-default-ai-sql-audit/reports/decision_memo.pdf) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/loan-default-ai-sql-audit)
-
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower"><img src="assets/ops-tower.png" alt="Power BI control tower page showing 54,909 orders shipped, 42.7% on time and 31,438 late"/></a></td>
-<td valign="top">
-
-### 📦 [Operations Control Tower](https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower)
-**Question.** Are orders shipped on the day they were promised, and if not, what should change?
-
-**Answer.** **57%** of 54,909 shipped orders were late, because the delivery promise was too short in all four shipping modes. New promise times and a noon cut-off for Same Day would cut that to about **16%** if shipping times stayed the same. The public dataset looks generated by rules, so this shows the method, not a real company.
-
-**Also.** 9 data checks that stop the build, a daily overdue-order check on GitHub Actions, an Excel MIS report and a 3-page Power BI report.
-
-`SQL` `DuckDB` `Python` `Power BI (DAX)` `Excel` `GitHub Actions`
-
-[Root cause note](https://github.com/akanksha-ghadage/AI-projects/blob/main/ops-control-tower/docs/root_cause_note.md) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower)
-
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/grocery-customer-campaigns"><img src="assets/grocery.png" alt="Grocery app home page showing 503 slipping households, 22% of households and $164,120 of spend lost"/></a></td>
-<td valign="top">
-
-### 🛒 [Grocery Customers and Campaigns](https://github.com/akanksha-ghadage/grocery-customer-campaigns)
-**Question.** Which customers are cutting their spending, and which coupon campaigns are worth repeating?
-
-**Answer.** **503 of 2,280** households (**22%**) cut their spending by more than half between the first and last quarters, a loss of **$164,120**. The first 100 on the contact list account for 55% of it. Households sent a campaign were already spending more before it began, so I recommended a random holdout test. The source doesn't say whether the data is real or simulated.
-
-**Also.** 1.69 million rows modelled in PostgreSQL and dbt with 48 data tests, and an AI analyst that scored **24/40** on its first test and **39/40** after I made every field in its request compulsory.
-
-`SQL` `PostgreSQL` `dbt` `DuckDB` `Python` `Streamlit` `Gemini` `GitHub Actions`
-
-**[▶ Live app](https://grocery-customer-campaigns.streamlit.app/)** · [Recommendation](https://github.com/akanksha-ghadage/grocery-customer-campaigns/blob/main/reports/recommendation.md) · [Code](https://github.com/akanksha-ghadage/grocery-customer-campaigns)
 
 </td>
 </tr>
@@ -105,77 +76,25 @@ Explore the source code, live apps and decision memos below.
 <td valign="top">
 
 ### 🌾 [Mandi Price Tracker](https://github.com/akanksha-ghadage/mandi-price-tracker)
-**Question:** Which mandi is paying the most for my crop today, and has the price suddenly jumped or crashed?
+Shows which mandi pays the most for a crop today. A daily pipeline loads about **17,000** government price reports, checks them with dbt and flags sudden price jumps. The checks caught **827 duplicate rows** in one day's data.
 
-**What I built:** A daily pipeline that loads about **16,000–17,000** Agmarknet price reports into MotherDuck, tests and models the data with dbt, and shows the best-paying mandis in Streamlit. A Mac in India runs ingestion and Telegram alerts. GitHub Actions runs tests and checks freshness. The pipeline removed **827 duplicate rows** from one daily feed.
-
-`Python` `SQL` `dbt` `DuckDB` `Streamlit` `GitHub Actions`
+`Python` `SQL` `dbt` `MotherDuck` `Streamlit` `GitHub Actions`
 
 **[▶ Live app](https://mandi-price-tracker-akanksha-ghadage.streamlit.app/)** · [Code](https://github.com/akanksha-ghadage/mandi-price-tracker)
 
 </td>
 </tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/bank-campaign-conversion"><img src="assets/bank.png" alt="Conversion by number of contacts chart"/></a></td>
-<td valign="top">
-
-### 🏦 [Bank Campaign Conversion](https://github.com/akanksha-ghadage/bank-campaign-conversion)
-**Question:** Where should a bank spend its limited calling time?
-
-**Answer:** Conversion falls from **14.6%** after one call to **5.8%** after six or more. One segment used **23,268 calls for just 150 sign-ups**. I recommended a randomised test of stopping after five attempts.
-
-`Python` `SQL` `Power BI` `45,211 records`
-
-[Decision memo (PDF)](https://github.com/akanksha-ghadage/bank-campaign-conversion/blob/main/campaign_recommendation.pdf) · [Code](https://github.com/akanksha-ghadage/bank-campaign-conversion)
-
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/online-retail-sales-reconciliation"><img src="assets/retail.png" alt="Excel reconciliation dashboard"/></a></td>
-<td valign="top">
-
-### 🧾 [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation)
-**Question:** What are the real net sales once returns and credits are taken out, and does every number tie back to source?
-
-**Answer:** **£9.77M** net sales from 541,909 invoice lines. Excel and SQL match **to the penny in all 13 months**. I traced a **£3,315 credit** to a possible stock-code error and documented the evidence in a finance handoff memo.
-
-`Excel` `Power Query` `XLOOKUP` `SQL`
-
-[Excel dashboard](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation/raw/main/excel/Retail_Sales_Reconciliation.xlsx) · [Finance handoff](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation/blob/main/reports/finance_handoff.md) · [Code](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation)
-
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats"><img src="assets/abtest.png" alt="A/B test effect by player group"/></a></td>
-<td valign="top">
-
-### 🧪 [A/B Test Case Study + Sample-Size Calculator](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats)
-**Question:** Should a mobile game move its first gate from level 30 to level 40?
-
-**Answer:** I recommended keeping the gate at level 30. Observed 7-day retention was **0.82 percentage points lower** in the test group (p = 0.002). A sample ratio mismatch was concentrated among players who completed fewer than 30 rounds. Using 30 rounds as a proxy for exposure, the estimated difference was **−0.87 percentage points** (p = 0.11). I built a calculator for sample size and minimum detectable effect.
-
-`Python` `pandas` `SciPy` `statsmodels` `Streamlit` `90,189 players`
-
-**[▶ Live calculator](https://ab-test-sample-size-calculator.streamlit.app/)** · [Decision memo](https://github.com/akanksha-ghadage/AI-projects/blob/main/ab-test-cookie-cats/reports/02_decision_memo.md) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats)
-
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations"><img src="assets/uber.png" alt="JFK pickup delay heatmap"/></a></td>
-<td valign="top">
-
-### 🚕 [Uber Pickup Delay Hotspots](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations)
-**Question:** Where and when do riders wait too long, often enough to fix?
-
-**Answer:** JFK Airport on weekday nights (9 to 10 p.m.): **37.3%** of pickups waited over 10 minutes, against **8.3%** elsewhere in Queens. It ranked first of 149 recurring hotspots across five comparable weeks.
-
-`SQL` `DuckDB` `pandas` `Power BI` `15.36M trips`
-
-[One-page recommendation (PDF)](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations/blob/main/docs/operations_recommendation.pdf) · [Code](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations)
-
-</td>
-</tr>
 </table>
+
+### More projects
+
+| Project | What I found | Tools |
+|---|---|---|
+| 🧾 [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation) | £9.77M net sales, matched to the penny in Excel and SQL for all 13 months | Excel, Power Query, SQL |
+| 🧪 [A/B Test and Calculator](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats) ([live](https://ab-test-sample-size-calculator.streamlit.app/)) | The change lowered 7-day retention by 0.82 points, so I advised against it | Python, statistics |
+| 🏦 [Bank Campaign Conversion](https://github.com/akanksha-ghadage/bank-campaign-conversion) | Sign-ups fell from 14.6% after one call to 5.8% after six or more | SQL, Python, Power BI |
+| 🚕 [Uber Pickup Delays](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations) | 37.3% of weekday 9–10 p.m. pickups at JFK waited over 10 minutes | SQL, DuckDB, Power BI |
+| 📦 [Operations Control Tower](https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower) | 57% of orders were late because the delivery promise was too short (public data that looks computer-made) | SQL, Power BI, Excel |
 
 ---
 
