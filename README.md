@@ -5,7 +5,7 @@
 ### Hi, I'm Akanksha 👋
 
 **MCA student in Pune (expected June 2027) seeking Data Analyst, Business Analyst or Risk Analyst internships and entry-level roles. Can start immediately, remote or anywhere in India.**<br/>
-I use SQL, Python, Power BI, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes eight projects and four live Streamlit apps, with a focus on banking, credit risk, product and operations analytics.
+I use SQL, Python, Power BI, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes nine projects and five live Streamlit apps, with a focus on banking, credit risk, product and operations analytics.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
@@ -80,6 +80,23 @@ Explore the source code, live apps and decision memos below.
 `SQL` `DuckDB` `Python` `Power BI (DAX)` `Excel` `GitHub Actions`
 
 [Root cause note](https://github.com/akanksha-ghadage/AI-projects/blob/main/ops-control-tower/docs/root_cause_note.md) · [Code](https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower)
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top"><a href="https://github.com/akanksha-ghadage/grocery-customer-campaigns"><img src="assets/grocery.png" alt="Grocery app home page showing 503 slipping households, 22% of households and $164,120 of spend lost"/></a></td>
+<td valign="top">
+
+### 🛒 [Grocery Customers and Campaigns](https://github.com/akanksha-ghadage/grocery-customer-campaigns)
+**Question.** Which customers are cutting their spending, and which coupon campaigns are worth repeating?
+
+**Answer.** **503 of 2,280** households (**22%**) cut their spending by more than half between the first and last quarters, a loss of **$164,120**. The first 100 on the contact list account for 55% of it. Households sent a campaign were already spending more before it began, so I recommended a random holdout test. The source doesn't say whether the data is real or simulated.
+
+**Also.** 1.69 million rows modelled in PostgreSQL and dbt with 48 data tests, and an AI analyst that scored **24/40** on its first test and **39/40** after I made every field in its request compulsory.
+
+`SQL` `PostgreSQL` `dbt` `DuckDB` `Python` `Streamlit` `Gemini` `GitHub Actions`
+
+**[▶ Live app](https://grocery-customer-campaigns.streamlit.app/)** · [Recommendation](https://github.com/akanksha-ghadage/grocery-customer-campaigns/blob/main/reports/recommendation.md) · [Code](https://github.com/akanksha-ghadage/grocery-customer-campaigns)
 
 </td>
 </tr>
