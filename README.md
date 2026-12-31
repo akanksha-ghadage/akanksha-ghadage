@@ -4,8 +4,8 @@
 
 ### Hi, I'm Akanksha 👋
 
-**MCA student in Pune (expected June 2027) seeking Data Analyst, Business Analyst or Risk Analyst internships and entry-level roles. Can start immediately, remote or anywhere in India.**<br/>
-I use SQL, Python, Power BI, Tableau, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes twelve projects, five live Streamlit apps and one live web tool, with a focus on banking, credit risk, product and operations analytics.
+**Final-year MCA student at PES's Modern College of Engineering, Pune, looking for data, business or risk analyst roles.**<br/>
+I use SQL, Python, Power BI and Excel to check data and turn it into clear recommendations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
