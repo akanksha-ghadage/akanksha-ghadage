@@ -80,7 +80,7 @@ Shows which mandi pays the most for a crop today. A daily pipeline loads about *
 
 `Python` `SQL` `dbt` `MotherDuck` `Streamlit` `GitHub Actions`
 
-**[▶ Live app](https://mandi-price-tracker-akanksha-ghadage.streamlit.app/)** · [Code](https://github.com/akanksha-ghadage/mandi-price-tracker)
+**[▶ Live app](https://mandi-price-tracker-akanksha-ghadage.streamlit.app/)** · [Code](https://github.com/akanksha-ghadage/mandi-price-tracker) · [Open to contributors](https://github.com/akanksha-ghadage/mandi-price-tracker/contribute)
 
 </td>
 </tr>
