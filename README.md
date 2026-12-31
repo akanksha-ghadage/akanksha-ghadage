@@ -119,8 +119,6 @@ Also: [UPI payments](https://github.com/akanksha-ghadage/upi-small-payments) · 
 - **Lead with the answer.** My decision memos explain the question, the result and what I would do next.
 - **Make it reproducible.** SQL, Python and tests are in the repo, so anyone can rerun the analysis and get the same result.
 
-📚 Python practice notebooks from my coursework: [python_assignments](https://github.com/akanksha-ghadage/python_assignments)
-
 ---
 
 <div align="center">
