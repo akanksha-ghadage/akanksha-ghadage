@@ -91,6 +91,7 @@ Shows which mandi pays the most for a crop today. A daily pipeline loads about *
 | Project | What I found | Tools |
 |---|---|---|
 | 📦 [Reorder First](https://github.com/akanksha-ghadage/inventory-reorder-first) | €5.63M of demand met an empty shelf. Allowing a second open order cut lost sales by 46% across 40 simulated runs | Power BI, DAX, Python |
+| 🚬 [UPI: Cigarette Shops and Chemists](https://github.com/akanksha-ghadage/upi-small-payments) | For every 2 UPI payments at a chemist, India now makes 3 at a cigarette shop, but chemists take in about four times the money | Python, pandas, Excel |
 | 🏏 [TossWise](https://github.com/akanksha-ghadage/tosswise) ([live](https://akanksha-ghadage.github.io/tosswise/)) | In T20s the toss winner won only 50.9% of 13,587 matches | Python, statistics |
 | 🧾 [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation) | £9.77M net sales, matched to the penny in Excel and SQL for all 13 months | Excel, Power Query, SQL |
 | 🧪 [A/B Test and Calculator](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats) ([live](https://ab-test-sample-size-calculator.streamlit.app/)) | The change lowered 7-day retention by 0.82 points, so I advised against it | Python, statistics |
