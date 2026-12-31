@@ -5,7 +5,7 @@
 ### Hi, I'm Akanksha 👋
 
 **MCA student in Pune (expected June 2027) seeking Data Analyst, Business Analyst or Risk Analyst internships and entry-level roles. Can start immediately, remote or anywhere in India.**<br/>
-I use SQL, Python, Power BI, Tableau, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes nine projects and five live Streamlit apps, with a focus on banking, credit risk, product and operations analytics.
+I use SQL, Python, Power BI, Tableau, Excel and dbt to reconcile data, test assumptions and turn findings into recommendations. My portfolio includes eleven projects, five live Streamlit apps and one live web tool, with a focus on banking, credit risk, product and operations analytics.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
@@ -90,11 +90,13 @@ Shows which mandi pays the most for a crop today. A daily pipeline loads about *
 
 | Project | What I found | Tools |
 |---|---|---|
+| 📦 [Reorder First](https://github.com/akanksha-ghadage/inventory-reorder-first) | €5.63M of demand met an empty shelf. Allowing a second open order cut lost sales by 46% across 40 simulated runs | Power BI, DAX, Python |
+| 🏏 [TossWise](https://github.com/akanksha-ghadage/tosswise) ([live](https://akanksha-ghadage.github.io/tosswise/)) | In T20s the toss winner won only 50.9% of 13,587 matches | Python, statistics |
 | 🧾 [Retail Sales Reconciliation](https://github.com/akanksha-ghadage/online-retail-sales-reconciliation) | £9.77M net sales, matched to the penny in Excel and SQL for all 13 months | Excel, Power Query, SQL |
 | 🧪 [A/B Test and Calculator](https://github.com/akanksha-ghadage/AI-projects/tree/main/ab-test-cookie-cats) ([live](https://ab-test-sample-size-calculator.streamlit.app/)) | The change lowered 7-day retention by 0.82 points, so I advised against it | Python, statistics |
 | 🏦 [Bank Campaign Conversion](https://github.com/akanksha-ghadage/bank-campaign-conversion) | Sign-ups fell from 14.6% after one call to 5.8% after six or more | SQL, Python, Power BI |
 | 🚕 [Uber Pickup Delays](https://github.com/akanksha-ghadage/nyc-uber-pickup-wait-operations) | 37.3% of weekday 9–10 p.m. pickups at JFK waited over 10 minutes | SQL, DuckDB, Power BI |
-| 📦 [Operations Control Tower](https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower) | 57% of orders were late because the delivery promise was too short (public data that looks computer-made) | SQL, Power BI, Excel |
+| 🚚 [Operations Control Tower](https://github.com/akanksha-ghadage/AI-projects/tree/main/ops-control-tower) | 57% of orders were late because the delivery promise was too short (public data that looks computer-made) | SQL, Power BI, Excel |
 
 ---
 
