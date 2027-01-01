@@ -4,8 +4,8 @@
 
 ### Hi, I'm Akanksha 👋
 
-**Final-year MCA student at PES's Modern College of Engineering, Pune, looking for data, business or risk analyst roles.**<br/>
-I use SQL, Python, Power BI and Excel to check data and turn it into clear recommendations.
+**MCA student in Pune (graduating 2027) looking for a Data Analyst / Business Intelligence internship.**<br/>
+I clean and check data before I trust it, find the one number that matters, and turn it into a clear recommendation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akanksha-ghadage-/)
 ![Location](https://img.shields.io/badge/Based_in-Pune,_India-7B2FBE?style=for-the-badge)
